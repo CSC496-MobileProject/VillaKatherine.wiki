@@ -1,0 +1,13 @@
+Personal Log for Nation Schell.
+
+Week 1
+* I helped to form the group, introducing the member to each other.
+ 
+Week 2 
+* I did extensive research, helping to choose a developer software, which is Visual Studio.
+* We (Brylan and myself) decided on Xamarin as the developer tool-kit for Microsoft's Virtual Studio.
+
+Week 3
+* We (Michelle and Myself) met with the QU IT Department about getting permissions.
+* We (Jon and myself) installed Xamarin in the Computer Science Lab.
+* We set up Meeting with the Board to see about what is necessary for the project.
