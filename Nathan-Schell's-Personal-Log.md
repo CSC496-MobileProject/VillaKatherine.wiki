@@ -11,3 +11,7 @@ Week 3
 * We (Michelle and Myself) met with the QU IT Department about getting permissions.
 * We (Jon and myself) installed Xamarin in the Computer Science Lab.
 * We set up Meeting with the Board to see about what is necessary for the project.
+
+Week 4
+* We (the group) scheduled a meeting with the client, Paul Brown, which will take place on Tuesday February 7th, at 4 p.m.
+* I reserved the IT room.
