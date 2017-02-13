@@ -2,6 +2,6 @@ The goal of this project is to create a mobile app to assist the tours of the Vi
 
 We can be contacted through :
 
-email : schelna@quincy.edy
+email : schelna@quincy.edu
 
 email : rainwbr@quincy.edu
