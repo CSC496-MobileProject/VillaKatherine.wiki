@@ -15,3 +15,8 @@ Week 3
 Week 4
 * We (the group) scheduled a meeting with the client, Paul Brown, which will take place on Tuesday February 7th, at 4 p.m.
 * I reserved the IT room.
+
+
+Week 5 
+* We (the group) are scheduled to tour the Villa and take pictures on Wed (2/15)
+* We (Brylan and myself) have created a persona for Paul, our contact.
