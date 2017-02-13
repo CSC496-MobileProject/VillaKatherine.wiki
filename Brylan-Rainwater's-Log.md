@@ -12,3 +12,7 @@
 * Started on Xamarin's mobile development tutorial
 * Looked into using panorama shots for virtual tour
 
+--- Week 4 (February 5-11 2017) ---
+* Worked on finishing the Xamarin tutorial (~60% done)
+* Installed iOS emulator for testing purposes
+* Added project description to main wiki page
