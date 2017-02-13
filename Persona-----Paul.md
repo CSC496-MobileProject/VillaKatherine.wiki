@@ -8,3 +8,6 @@ title: Friends of the Castle Vice President
 org: Friends of the Castle
 
 email : paulbrown2003@comcast.net
+
+
+Paul is the Vice President of the Friends of the Castle, who is a non-profit organization designed to get more people culturally aware.
