@@ -16,3 +16,7 @@
 * Worked on finishing the Xamarin tutorial (~60% done)
 * Installed iOS emulator for testing purposes
 * Added project description to main wiki page
+
+--- Week 5 (February 12-18 2017) ---
+* Designed interface for app 
+* Looked at color schemes
