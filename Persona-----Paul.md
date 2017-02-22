@@ -16,3 +16,7 @@ The app will be for people who are taking the tour of the Villa. We are under th
 
 
 https://github.com/CSC496-MobileProject/VillaKatherine/issues/4
+
+
+
+https://cloud.githubusercontent.com/assets/25354408/23196262/1603210c-f87e-11e6-8cfb-788ab1a0fd35.JPG
