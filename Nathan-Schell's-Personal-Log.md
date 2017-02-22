@@ -22,6 +22,12 @@ Week 5
 * We (Brylan and myself) have created a persona for Paul, our contact.
 
 Week 6
-* Week took over 400 pictures at the Villa on Wednesday.
+* We took over 400 pictures at the Villa on Wednesday.
 *Friday (2/17) I installed Xamarin on my home computer.
+
+Goal for Week 7:
+* Need to meet as a group (and collaborate on app)
+* Edit the photos - choose pamphlet facts
+* Wednesday (3/1) Meet with Paul.
+* Need to present the App (skeleton) to Dr. Li.
 
