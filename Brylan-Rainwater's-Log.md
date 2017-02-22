@@ -20,3 +20,8 @@
 --- Week 5 (February 12-18 2017) ---
 * Designed interface for app 
 * Looked at color schemes
+
+--- Week 6 (February 19-25 2017) ---
+* Created template for app
+* Uploaded project folder to github
+* Researched layouts vs. activities and when to use them in mobile apps
