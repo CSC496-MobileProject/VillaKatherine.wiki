@@ -20,3 +20,8 @@ Week 4
 Week 5 
 * We (the group) are scheduled to tour the Villa and take pictures on Wed (2/15)
 * We (Brylan and myself) have created a persona for Paul, our contact.
+
+Week 6
+* Week took over 400 pictures at the Villa on Wednesday.
+*Friday (2/17) I installed Xamarin on my home computer.
+
