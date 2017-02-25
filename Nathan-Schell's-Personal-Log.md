@@ -35,9 +35,13 @@ Week 7:
 * The group met on Thursday (2/24) and we configured some setting on Xamarin to better allow me to understand the functionality of the toolkit.
 * Installed GitHub shell on my home computer and Created a clone of the project. (2/25)
 * Decided on meeting Dr. Li on Wednesday to present the project.
+
     Goal for Weekend/Monday:
+
 * isolate facts from the pamphlet to use in the Room/ Home pages
+
    Goal for Tueday/Wednesday:
+
 *Meet again as a group.
 *Present the rough design to Paul/ Show him the isolated facts for Linda Moore to revise.
 *Possibly help Paul upload a 360 photo (one of the 35 we have) to the Villa's Facebook to generate interest in the project.
