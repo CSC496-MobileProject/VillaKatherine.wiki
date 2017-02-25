@@ -25,7 +25,7 @@ Week 6
 * We took over 400 pictures at the Villa on Wednesday.
 * Friday (2/17) I installed Xamarin on my home computer.
 
-Goal for Week 7:
+**Goal for Week 7:**
 * Need to meet as a group (and collaborate on app)
 * Edit the photos - choose pamphlet facts
 * Wednesday (3/1) Meet with Paul.
@@ -36,11 +36,11 @@ Week 7:
 * Installed GitHub shell on my home computer and Created a clone of the project. (2/25)
 * Decided on meeting Dr. Li on Wednesday to present the project.
 
-    Goal for Weekend/Monday:
+    **Goal for Weekend/Monday:**
 
 * isolate facts from the pamphlet to use in the Room/ Home pages
 
-   Goal for Tueday/Wednesday:
+   **Goal for Tueday/Wednesday:**
 
 *Meet again as a group.
 *Present the rough design to Paul/ Show him the isolated facts for Linda Moore to revise.
