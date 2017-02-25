@@ -42,7 +42,7 @@ Week 7:
 
    **Goal for Tueday/Wednesday:**
 
-* Meet again as a group.
+* Meet again as a group. (Present Ideas for making the pages)
 
 * Present the rough design to Paul/ Show him the isolated facts for Linda Moore to revise.
 
