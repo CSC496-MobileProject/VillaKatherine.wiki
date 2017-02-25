@@ -42,7 +42,9 @@ Week 7:
 
    **Goal for Tueday/Wednesday:**
 
-*Meet again as a group.
-*Present the rough design to Paul/ Show him the isolated facts for Linda Moore to revise.
-*Possibly help Paul upload a 360 photo (one of the 35 we have) to the Villa's Facebook to generate interest in the project.
+* Meet again as a group.
+
+* Present the rough design to Paul/ Show him the isolated facts for Linda Moore to revise.
+
+* Possibly help Paul upload a 360 photo (one of the 35 we have) to the Villa's Facebook to generate interest in the project.
 
