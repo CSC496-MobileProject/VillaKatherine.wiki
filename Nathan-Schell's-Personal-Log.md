@@ -51,6 +51,8 @@ Week 7:
 Week 8:
  * The group met on Tuesday (2/28) and discussed the implementation, personally I got the parlor page implemented.
  * A copy of our facts has been uploaded to Google Drive. (group effort) This still needs proofread by Linda Moore.
+
+
  **Goals for rest of Week**
 * Implement rest of the Rooms, make them more functional by adding code to the buttons.
 * Meet with Paul on (3/1) help him upload a 360 photo to Facebook.
