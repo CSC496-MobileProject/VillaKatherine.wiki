@@ -25,3 +25,8 @@
 * Created template for app
 * Uploaded project folder to github
 * Researched layouts vs. activities and when to use them in mobile apps
+
+--- Week 7 (February 26-March 4) ---
+* Created layouts for each page
+* Created Activities that will host the logic behind the pages used for redirects, and buttons
+* Archived and published first .apk to test on live phone (successful)
