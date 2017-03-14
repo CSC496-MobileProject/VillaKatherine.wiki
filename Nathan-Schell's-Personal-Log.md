@@ -55,5 +55,10 @@ Week 7 cont'd:
 
  **Goals for rest of Week**
 * Implement some of the rest of the Rooms, make them more functional by adding code to the buttons.
-* Meet with Paul on (3/1) help him upload a 360 photo to Facebook.
+* Meet with Paul on (3/1) help him upload a 360 photo to Facebook. (MEETING POSTPONED until Thursday 3/16)
 * Meet as a group after the meeting with Dr. Li at 11 tomorrow. (3/1)
+
+Week 8:
+* Meeting with Paul has been scheduled to take place on Thursday. We proposed 3 p.m. but we are still awaiting confirmation.
+* I have added the text which will be used for the room pages to a GitHub issue.
+* this text will be implemented into the application.
