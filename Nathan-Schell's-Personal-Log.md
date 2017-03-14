@@ -62,3 +62,4 @@ Week 8:
 * Meeting with Paul has been scheduled to take place on Thursday. We proposed 3 p.m. but we are still awaiting confirmation.
 * I have added the text which will be used for the room pages to a GitHub issue.
 * this text will be implemented into the application.
+* I helped to name the room pages. Parlor. Courtyard. etc.
