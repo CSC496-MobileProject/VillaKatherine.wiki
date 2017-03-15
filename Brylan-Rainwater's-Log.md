@@ -26,7 +26,17 @@
 * Uploaded project folder to github
 * Researched layouts vs. activities and when to use them in mobile apps
 
---- Week 7 (February 26-March 4) ---
+--- Week 7 (February 26-March 4 2017) ---
 * Created layouts for each page
 * Created Activities that will host the logic behind the pages used for redirects, and buttons
 * Archived and published first .apk to test on live phone (successful)
+
+--- Week 8 (March 5-11 2017) ---
+* Remade app after fatal crash
+* Added specific rooms page
+* Used variables to populate room page, depending on value passed to activity
+PROGRESS REPORT
+a. We completely reworked to program to make it more simple, and intuitive. We also added the specific room pages, and text information that Paul wanted.
+b. I reworked the app using the skeleton of the previous version, after the crash.
+c. We plan to add the rest of the buttons for each room, and format to make it look nicer
+d. I will be adding the function to the rest of the buttons.
