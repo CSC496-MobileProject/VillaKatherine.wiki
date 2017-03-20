@@ -63,3 +63,24 @@ Week 8:
 * I have added the text which will be used for the room pages to a GitHub issue.
 * this text will be implemented into the application.
 * I helped to name the room pages. Parlor. Courtyard. etc.
+
+
+
+WEEK 9: AFTER our meeting with Paul, we were asked to undergo several changes which we saw to this week.
+
+First, We were asked to look into the price it would cost to make this available on the play store.
+
+Also, we were asked if it was possible for a presentation of May 9th (its during exams so they completely understand if we cannot make it.) to show their board the app. They have refreshments, and would appreciate us meeting at 5:30.
+
+Next, we were asked to revise the Text on the rooms pages, which I have done and uploaded to GitHub.
+
+They we also wondering about Contact Info, which I have found and has been added underneath the Home Page.
+
+Lastly, they were wondering if we could add a timeline about the local dates of importance to the Villa. This we are still working on, but have a great start. I have added most of the text we will be using to GitHub and we have decided to change the VR rooms page to Timeline, I've changed the names of the buttons.
+
+
+GOAL FOR NEXT WEEK. 
+
+Finish the App!!
+We should get the timeline uploaded and make the contact info look a little prettier. We also need to meet as a group and choose a little better of a color scheme.
+We need to add the rest of the pictures.
