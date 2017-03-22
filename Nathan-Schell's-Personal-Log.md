@@ -78,6 +78,7 @@ They we also wondering about Contact Info, which I have found and has been added
 
 Lastly, they were wondering if we could add a timeline about the local dates of importance to the Villa. This we are still working on, but have a great start. I have added most of the text we will be using to GitHub and we have decided to change the VR rooms page to Timeline, I've changed the names of the buttons.
 
+Personally, I skimmed through the pamphlets once again, this time constructing a timeline to use for the app. Also, I have organized the group, contacting each member about the when the meetings are, among other things(such as specifically putting together the photos everyone is choosing). Additionally, I set up another meeting with Paul on Thursday 23rd at 3 (same time as last week). Finally, I have worked on the coding of the app, changing all the VR to timeline (.cs, .xml, .axml). I have added the string which will display the timeline text.
 
 GOAL FOR NEXT WEEK. 
 
