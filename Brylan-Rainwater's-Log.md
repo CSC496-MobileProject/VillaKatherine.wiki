@@ -51,5 +51,5 @@ d. I will be adding the function to the rest of the buttons.
 a. We added the final touches to the logic behind buttons and populating images. Also added more of Paul's requests.
 b. I added logic behind all the buttons, and the functions to call images to display based on variable passed to the layout. I also cleaned up the layouts with linear layout boxes, and fixed some of the text.
 c. We plan to finish the app completely. This will include formatting things to look nice no matter what resolution the client device is. We will also finish the timeline tab that Paul requested.
-d. I will be formatting the layouts, and reworking some of the alignment issues that we experience when using the app on devices with different resolutions.
+d. I will be formatting the layouts, and reworking some of the alignment issues that we experience when using the app on devices with different resolutions. I will also be making the picture view with zoom functionality operational.
 
