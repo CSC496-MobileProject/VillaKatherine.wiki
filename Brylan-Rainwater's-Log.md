@@ -35,8 +35,21 @@
 * Remade app after fatal crash
 * Added specific rooms page
 * Used variables to populate room page, depending on value passed to activity
-PROGRESS REPORT
+* PROGRESS REPORT
 a. We completely reworked to program to make it more simple, and intuitive. We also added the specific room pages, and text information that Paul wanted.
 b. I reworked the app using the skeleton of the previous version, after the crash.
 c. We plan to add the rest of the buttons for each room, and format to make it look nicer
 d. I will be adding the function to the rest of the buttons.
+
+--- Week 9 (March 12-18 2017) ---
+* Added all buttons for rooms
+* Updated contact info on home page
+* Added images for use as background on room buttons
+* Added image for home page
+* Individual rooms page now dynamically populates the corresponding image
+* PROGRESS REPORT
+a. We added the final touches to the logic behind buttons and populating images. Also added more of Paul's requests.
+b. I added logic behind all the buttons, and the functions to call images to display based on variable passed to the layout. I also cleaned up the layouts with linear layout boxes, and fixed some of the text.
+c. We plan to finish the app completely. This will include formatting things to look nice no matter what resolution the client device is. We will also finish the timeline tab that Paul requested.
+d. I will be formatting the layouts, and reworking some of the alignment issues that we experience when using the app on devices with different resolutions.
+
