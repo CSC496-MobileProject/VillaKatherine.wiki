@@ -92,4 +92,6 @@ As a group we met on Thursday 3/23 to get tasks for each person in the group. Af
 
 Michelle, Jon, and I met with Paul Brown and Linda Moore do see about any more changes. We've agreed to meet in two weeks time (April 6th, 2017) to show a finalized version of the project.
 
-On Monday 3/27, Michelle and I had a group meeting where we worked out the issue about the timeline and making it look nice.
+Over the Weekend I did extensive research on phone rotation. On Monday 3/27, Michelle and I had a group meeting where we worked out the issue about the timeline and making it look nice.
+
+I have contacted Jon about getting his issue completed. Also at the group meeting with Michelle we went over how to use Github Desktop.
