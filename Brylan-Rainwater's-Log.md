@@ -53,3 +53,13 @@ b. I added logic behind all the buttons, and the functions to call images to dis
 c. We plan to finish the app completely. This will include formatting things to look nice no matter what resolution the client device is. We will also finish the timeline tab that Paul requested.
 d. I will be formatting the layouts, and reworking some of the alignment issues that we experience when using the app on devices with different resolutions. I will also be making the picture view with zoom functionality operational.
 
+--- Week 10 (March 19-25 2017) ---
+* Added zoom functionality for photos
+* Fixed the resizing issue, so that it fits all screen sizes
+* Added images to the photos page
+* PROGRESS REPORT
+a. We added zoom and panning for images in the photos section, added photos to the photos page, fixed the resizing issue, and picked a color scheme.
+b. I added logic behind the pinch-zoom and image panning. I also fixed the resizing issue by manipulating the weight property of buttons. I also added several images to the photos section.
+c. Upon testing on a test user's phone, there is a slight issue with the image not filling the entire webview, this needs to be addressed, so that it's a solid picture for all devices. The color scheme needs to be fixed, as it only shows up on Visual Studio, and not on the actual devices.
+d. I will be fixing the image issue where it doesn't fill the webview entirely, and adding the rest of the images to the photos page. I will also be helping with getting the color scheme to show up correctly.
+
