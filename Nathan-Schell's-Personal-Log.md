@@ -95,3 +95,9 @@ Michelle, Jon, and I met with Paul Brown and Linda Moore do see about any more c
 Over the Weekend I did extensive research on phone rotation. On Monday 3/27, Michelle and I had a group meeting where we worked out the issue about the timeline and making it look nice.
 
 I have contacted Jon about getting his issue completed. Also at the group meeting with Michelle we went over how to use Github Desktop.
+
+
+CrossTesting Week
+I made a start on the website. it is on GitHub.
+
+I made the users Manual  which is also on GitHub.
