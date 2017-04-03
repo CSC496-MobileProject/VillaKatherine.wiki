@@ -101,3 +101,5 @@ CrossTesting Week
 I made a start on the website. it is on GitHub.
 
 I made the users Manual  which is also on GitHub.
+
+Also, I set up a meeting with Paul Thursday the 6th.
